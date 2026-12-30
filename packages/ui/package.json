@@ -1,0 +1,13 @@
+{
+  "name": "@sacredmusicfellowship/ui",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Components shared by Sacred Music Fellowship apps, on web and native",
+  "type": "module",
+  "exports": {
+    ".": {
+      "react-native": "./src/index.native.ts",
+      "default": "./src/index.ts"
+    }
+  }
+}

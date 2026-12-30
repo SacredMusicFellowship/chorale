@@ -1,0 +1,39 @@
+# Working on Chorale
+
+The shared component library and theme for Sacred Music Fellowship apps. These rules are for people and Claude alike.
+
+## Working rules
+
+- **The repo is public.** No Asana links or ids (refer to a task by its Task ID, such as `ENG-306`), no people's names, no secrets, and fake data only in stories, tests and screenshots
+- Never commit to `main`. Branch as `type/short-description` and open a PR. A person merges it
+- Commit messages start with `feat:`, `fix:`, `chore:`, `refactor:` or `docs:`, and end with the Task ID in brackets
+- A new dependency needs approval first
+
+## Components
+
+Each component has its own folder, `packages/ui/src/components/<Name>/`:
+
+| File | What it holds |
+|---|---|
+| `<Name>.tsx` | The web version |
+| `<Name>.native.tsx` | The native version |
+| `<Name>.schema.ts` | A Zod schema for the options. The source of truth |
+| `<Name>.types.ts` | `<Name>Props`, inferred from the schema. Never written by hand |
+| `<Name>.stories.tsx` | A `Web` and a `Native` story |
+| `<Name>.test.tsx`, `<Name>.native.test.tsx` | Tests for each version |
+| `<Name>.css` | Optional, only for styles that don't fit as Tailwind classes |
+
+Export it from both `packages/ui/src/index.ts` and `packages/ui/src/index.native.ts`.
+
+## Web and native stay in step
+
+- **A change to one version updates the other in the same PR.** CI fails otherwise
+- Both versions take the same options, imported from `<Name>.types.ts`
+- When a change truly applies to one side only, add a line to the PR description: `Parity exception (Button): hover style only exists on web`
+- CI can't tell whether the two look alike. Compare them in Storybook when reviewing
+
+## Styling
+
+- Tailwind classes, with NativeWind on native. No other UI library
+- Set text sizes explicitly. React Native's default text is smaller than the web's, so the two versions drift without it
+- Components hold no app logic: no data fetching, no Supabase, no Next.js or Expo Router
