@@ -7,6 +7,11 @@ const config: StorybookConfig = {
     name: "@storybook/react-native-web-vite",
     options: { pluginReactOptions: { jsxImportSource: "nativewind" } },
   },
+  storySorts: [
+    {
+      order: ["Introduction", "Theming", ["Overview", "Colors", "Typography", "Shape and spacing", "Buttons and fields"]],
+    },
+  ],
   core: { disableTelemetry: true },
 };
 

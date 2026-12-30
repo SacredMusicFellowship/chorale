@@ -4,5 +4,10 @@
   "private": true,
   "description": "Colors, fonts, corners and spacing shared by Sacred Music Fellowship apps",
   "type": "module",
-  "exports": { ".": "./src/index.ts" }
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
 }

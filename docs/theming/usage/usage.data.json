@@ -1,0 +1,443 @@
+{
+  "recordedOn": "2026-12-29",
+  "source": "singjam-connect main at d1181ea",
+  "colors": {
+    "slate-50": { "web": 45, "native": 19 },
+    "slate-100": { "web": 48, "native": 21 },
+    "slate-200": { "web": 126, "native": 36 },
+    "slate-300": { "web": 39, "native": 5 },
+    "slate-400": { "web": 90, "native": 16 },
+    "slate-500": { "web": 114, "native": 40 },
+    "slate-600": { "web": 100, "native": 28 },
+    "slate-700": { "web": 57, "native": 25 },
+    "slate-800": { "web": 23, "native": 3 },
+    "slate-900": { "web": 72, "native": 21 },
+    "zinc-50": { "web": 168, "native": 30 },
+    "zinc-100": { "web": 277, "native": 132 },
+    "zinc-200": { "web": 430, "native": 152 },
+    "zinc-300": { "web": 150, "native": 30 },
+    "zinc-400": { "web": 236, "native": 174 },
+    "zinc-500": { "web": 235, "native": 99 },
+    "zinc-600": { "web": 139, "native": 47 },
+    "zinc-700": { "web": 181, "native": 62 },
+    "zinc-800": { "web": 26, "native": 11 },
+    "zinc-900": { "web": 167, "native": 143 },
+    "red-50": { "web": 41, "native": 4 },
+    "red-100": { "web": 7, "native": 0 },
+    "red-200": { "web": 16, "native": 4 },
+    "red-300": { "web": 9, "native": 0 },
+    "red-400": { "web": 12, "native": 0 },
+    "red-500": { "web": 42, "native": 23 },
+    "red-600": { "web": 84, "native": 10 },
+    "red-700": { "web": 15, "native": 1 },
+    "red-800": { "web": 5, "native": 0 },
+    "amber-50": { "web": 57, "native": 21 },
+    "amber-100": { "web": 33, "native": 7 },
+    "amber-200": { "web": 22, "native": 6 },
+    "amber-300": { "web": 31, "native": 4 },
+    "amber-400": { "web": 162, "native": 8 },
+    "amber-500": { "web": 159, "native": 81 },
+    "amber-600": { "web": 107, "native": 46 },
+    "amber-700": { "web": 86, "native": 36 },
+    "amber-800": { "web": 15, "native": 10 },
+    "amber-900": { "web": 3, "native": 0 },
+    "green-50": { "web": 12, "native": 5 },
+    "green-100": { "web": 10, "native": 2 },
+    "green-200": { "web": 3, "native": 3 },
+    "green-300": { "web": 2, "native": 0 },
+    "green-400": { "web": 9, "native": 0 },
+    "green-500": { "web": 10, "native": 2 },
+    "green-600": { "web": 20, "native": 3 },
+    "green-700": { "web": 23, "native": 7 },
+    "green-800": { "web": 1, "native": 2 },
+    "green-900": { "web": 1, "native": 0 },
+    "emerald-50": { "web": 1, "native": 1 },
+    "emerald-100": { "web": 1, "native": 1 },
+    "emerald-500": { "web": 1, "native": 0 },
+    "emerald-600": { "web": 3, "native": 0 },
+    "emerald-700": { "web": 2, "native": 1 },
+    "teal-100": { "web": 1, "native": 0 },
+    "teal-300": { "web": 2, "native": 0 },
+    "teal-500": { "web": 4, "native": 0 },
+    "teal-700": { "web": 8, "native": 0 },
+    "teal-800": { "web": 1, "native": 0 },
+    "sky-50": { "web": 1, "native": 1 },
+    "sky-100": { "web": 2, "native": 1 },
+    "sky-200": { "web": 1, "native": 0 },
+    "sky-500": { "web": 1, "native": 0 },
+    "sky-600": { "web": 3, "native": 2 },
+    "sky-700": { "web": 3, "native": 2 },
+    "blue-50": { "web": 0, "native": 1 },
+    "blue-200": { "web": 0, "native": 1 },
+    "blue-500": { "web": 2, "native": 0 },
+    "blue-700": { "web": 0, "native": 1 },
+    "indigo-50": { "web": 7, "native": 1 },
+    "indigo-100": { "web": 8, "native": 0 },
+    "indigo-200": { "web": 12, "native": 3 },
+    "indigo-300": { "web": 2, "native": 0 },
+    "indigo-400": { "web": 4, "native": 0 },
+    "indigo-500": { "web": 5, "native": 6 },
+    "indigo-600": { "web": 4, "native": 3 },
+    "indigo-700": { "web": 1, "native": 1 },
+    "indigo-900": { "web": 3, "native": 0 },
+    "violet-50": { "web": 6, "native": 0 },
+    "violet-100": { "web": 3, "native": 0 },
+    "violet-200": { "web": 4, "native": 0 },
+    "violet-300": { "web": 2, "native": 0 },
+    "violet-400": { "web": 2, "native": 0 },
+    "violet-500": { "web": 3, "native": 0 },
+    "violet-600": { "web": 6, "native": 1 },
+    "violet-700": { "web": 8, "native": 0 },
+    "violet-800": { "web": 5, "native": 0 },
+    "violet-900": { "web": 3, "native": 0 }
+  },
+  "fontSizes": {
+    "sm": { "web": 830, "native": 306 },
+    "xs": { "web": 599, "native": 203 },
+    "base": { "web": 56, "native": 31 },
+    "xl": { "web": 67, "native": 5 },
+    "2xl": { "web": 22, "native": 12 },
+    "10px": { "web": 21, "native": 9 },
+    "3xl": { "web": 7, "native": 8 },
+    "lg": { "web": 10, "native": 4 },
+    "11px": { "web": 3, "native": 1 },
+    "5xl": { "web": 2, "native": 1 },
+    "4xl": { "web": 1, "native": 2 },
+    "17px": { "web": 1, "native": 1 },
+    "15px": { "web": 0, "native": 1 },
+    "7xl": { "web": 1, "native": 0 },
+    "9px": { "web": 1, "native": 0 },
+    "0.85rem": { "web": 1, "native": 0 }
+  },
+  "fontWeights": {
+    "medium": { "web": 503, "native": 217 },
+    "semibold": { "web": 331, "native": 179 },
+    "normal": { "web": 41, "native": 19 },
+    "bold": { "web": 18, "native": 21 }
+  },
+  "radii": {
+    "full": { "web": 466, "native": 168 },
+    "xl": { "web": 263, "native": 137 },
+    "default": { "web": 272, "native": 33 },
+    "2xl": { "web": 133, "native": 36 },
+    "lg": { "web": 73, "native": 22 },
+    "md": { "web": 18, "native": 3 },
+    "sm": { "web": 2, "native": 0 },
+    "3xl": { "web": 1, "native": 1 }
+  },
+  "spacing": {
+    "3": { "web": 677, "native": 394 },
+    "2": { "web": 723, "native": 302 },
+    "4": { "web": 437, "native": 410 },
+    "1": { "web": 404, "native": 174 },
+    "1.5": { "web": 373, "native": 102 },
+    "2.5": { "web": 214, "native": 46 },
+    "0.5": { "web": 151, "native": 59 },
+    "5": { "web": 176, "native": 27 },
+    "6": { "web": 77, "native": 46 },
+    "8": { "web": 47, "native": 32 },
+    "10": { "web": 15, "native": 16 },
+    "16": { "web": 9, "native": 10 },
+    "12": { "web": 2, "native": 12 },
+    "3.5": { "web": 4, "native": 3 },
+    "0": { "web": 7, "native": 0 },
+    "7": { "web": 2, "native": 2 },
+    "24": { "web": 2, "native": 0 },
+    "9": { "web": 2, "native": 0 },
+    "14": { "web": 2, "native": 0 },
+    "20": { "web": 0, "native": 1 }
+  },
+  "shadows": {
+    "sm": { "web": 68, "native": 0 },
+    "lg": { "web": 19, "native": 1 },
+    "md": { "web": 11, "native": 0 },
+    "xl": { "web": 3, "native": 0 },
+    "default": { "web": 2, "native": 0 }
+  },
+  "mainButtonSizes": [
+    {
+      "name": "Large",
+      "app": "web",
+      "uses": 18,
+      "className": "rounded-full bg-amber-500 px-5 py-2.5 text-sm font-semibold text-white hover:bg-amber-400"
+    },
+    {
+      "name": "Medium",
+      "app": "web",
+      "uses": 9,
+      "className": "rounded-full bg-amber-500 px-4 py-2 text-sm font-semibold text-white hover:bg-amber-400"
+    },
+    {
+      "name": "Medium, wider",
+      "app": "web",
+      "uses": 7,
+      "className": "rounded-full bg-amber-500 px-5 py-2 text-sm font-semibold text-white hover:bg-amber-400"
+    },
+    {
+      "name": "Medium, shorter",
+      "app": "web",
+      "uses": 5,
+      "className": "rounded-full bg-amber-500 px-4 py-1.5 text-sm font-semibold text-white hover:bg-amber-400"
+    },
+    {
+      "name": "Small",
+      "app": "web",
+      "uses": 6,
+      "className": "rounded-full bg-amber-500 px-3 py-1.5 text-xs font-semibold text-white hover:bg-amber-400"
+    },
+    {
+      "name": "Darker when pointed at",
+      "app": "web",
+      "uses": 4,
+      "className": "rounded-full bg-amber-500 px-4 py-2.5 text-sm font-semibold text-white hover:bg-amber-600"
+    }
+  ],
+  "buttons": [
+    {
+      "name": "Dark",
+      "app": "web",
+      "uses": 4,
+      "className": "rounded-full bg-zinc-900 px-4 py-2 text-sm font-medium text-white hover:bg-zinc-800"
+    },
+    {
+      "name": "Delete",
+      "app": "web",
+      "uses": 4,
+      "className": "rounded-full bg-red-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-red-700"
+    },
+    {
+      "name": "Prompt",
+      "app": "web",
+      "uses": 2,
+      "className": "rounded-full bg-indigo-500 px-2.5 py-1.5 text-xs font-medium text-white hover:bg-indigo-400"
+    },
+    {
+      "name": "Outline, zinc",
+      "app": "web",
+      "uses": 7,
+      "className": "rounded-full border border-zinc-300 bg-white px-4 py-2.5 text-sm font-medium text-zinc-700 hover:bg-zinc-50"
+    },
+    {
+      "name": "Outline, small zinc",
+      "app": "web",
+      "uses": 5,
+      "className": "rounded-full border border-zinc-300 px-3 py-1.5 text-xs font-medium text-zinc-600 hover:bg-zinc-50"
+    },
+    {
+      "name": "Outline, slate",
+      "app": "web",
+      "uses": 5,
+      "className": "rounded-full border border-slate-200 bg-white px-3 py-1 text-sm text-slate-700 hover:border-amber-300 hover:text-amber-700"
+    },
+    {
+      "name": "Main",
+      "app": "native",
+      "uses": 3,
+      "className": "rounded-full bg-amber-500 px-3 py-1.5",
+      "labelClassName": "text-xs font-semibold text-white"
+    },
+    {
+      "name": "Outline",
+      "app": "native",
+      "uses": 5,
+      "className": "rounded-full border border-zinc-200 bg-white px-4 py-2.5",
+      "labelClassName": "text-sm text-zinc-600"
+    }
+  ],
+  "fields": [
+    {
+      "name": "Zinc 300 border",
+      "app": "web",
+      "uses": 16,
+      "className": "rounded-xl border border-zinc-300 px-3 py-2 text-sm"
+    },
+    {
+      "name": "Zinc 300 border, ring when active",
+      "app": "web",
+      "uses": 5,
+      "className": "rounded-xl border border-zinc-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-transparent"
+    },
+    {
+      "name": "Zinc 200 border, amber border when active",
+      "app": "web",
+      "uses": 5,
+      "className": "rounded-xl border border-zinc-200 px-3 py-2 text-sm focus:border-amber-400 focus:outline-none"
+    },
+    {
+      "name": "Slate 200 border, taller",
+      "app": "web",
+      "uses": 4,
+      "className": "rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-transparent"
+    },
+    {
+      "name": "Small",
+      "app": "web",
+      "uses": 4,
+      "className": "rounded-xl border border-zinc-300 px-2.5 py-1.5 text-xs focus:border-amber-400 focus:outline-none focus:ring-1 focus:ring-amber-400"
+    },
+    {
+      "name": "Zinc 200 border",
+      "app": "native",
+      "uses": 9,
+      "className": "border border-zinc-200 rounded-xl px-3 py-2 text-zinc-900"
+    },
+    {
+      "name": "Zinc 200 border, larger",
+      "app": "native",
+      "uses": 6,
+      "className": "border border-zinc-200 rounded-xl px-4 py-3 text-zinc-900"
+    },
+    {
+      "name": "Slate 200 border, tighter corners",
+      "app": "native",
+      "uses": 4,
+      "className": "border border-slate-200 rounded-lg px-4 py-3 text-slate-900"
+    }
+  ],
+  "cards": [
+    {
+      "name": "Zinc, 16px corners",
+      "app": "web",
+      "uses": 12,
+      "className": "rounded-2xl border border-zinc-200 bg-white p-5"
+    },
+    {
+      "name": "Zinc, 16px corners, shadow",
+      "app": "web",
+      "uses": 11,
+      "className": "rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm"
+    },
+    {
+      "name": "Slate, 12px corners",
+      "app": "web",
+      "uses": 16,
+      "className": "rounded-xl border border-slate-200 bg-white p-5"
+    },
+    {
+      "name": "Zinc, 16px corners",
+      "app": "native",
+      "uses": 9,
+      "className": "rounded-2xl border border-zinc-200 bg-white p-4"
+    },
+    {
+      "name": "Light zinc, 12px corners",
+      "app": "native",
+      "uses": 11,
+      "className": "bg-white rounded-xl border border-zinc-100"
+    }
+  ],
+  "textPairs": [
+    {
+      "name": "Main button",
+      "text": "white",
+      "background": "amber-500",
+      "usedFor": "White on the main amber"
+    },
+    {
+      "name": "Light text",
+      "text": "zinc-400",
+      "background": "white",
+      "usedFor": "Hints and section labels"
+    },
+    {
+      "name": "Links",
+      "text": "amber-600",
+      "background": "white",
+      "usedFor": "Links and labels"
+    },
+    {
+      "name": "Error, native",
+      "text": "red-500",
+      "background": "white",
+      "usedFor": "Error text, mostly on native"
+    },
+    {
+      "name": "Prompt button",
+      "text": "white",
+      "background": "indigo-500",
+      "usedFor": "White on indigo"
+    },
+    {
+      "name": "Muted text",
+      "text": "zinc-500",
+      "background": "white",
+      "usedFor": "Details under a title"
+    },
+    {
+      "name": "Error, web",
+      "text": "red-600",
+      "background": "white",
+      "usedFor": "Error text, mostly on web"
+    },
+    {
+      "name": "Label on tint",
+      "text": "amber-700",
+      "background": "amber-50",
+      "usedFor": "Text on light amber"
+    },
+    {
+      "name": "Success",
+      "text": "green-700",
+      "background": "white",
+      "usedFor": "Confirmed and saved"
+    },
+    {
+      "name": "Main text",
+      "text": "zinc-900",
+      "background": "white",
+      "usedFor": "Headings and body"
+    }
+  ],
+  "differences": [
+    {
+      "topic": "Two grays",
+      "today": "Zinc and slate look almost the same and are used for the same jobs. Over half of the slate on web is in admin and the song editor.",
+      "question": "Is there a reason to keep both?"
+    },
+    {
+      "topic": "Main button",
+      "today": "At least six sizes on web. Most get lighter when pointed at, and six get darker.",
+      "question": "Which sizes do we need?"
+    },
+    {
+      "topic": "Button text",
+      "today": "White on amber is below the contrast guideline. So is white on indigo, by a little.",
+      "question": "Should the text or the background change?"
+    },
+    {
+      "topic": "Light text and links",
+      "today": "Zinc 400 text and amber 600 links are below the contrast guideline on white.",
+      "question": "Which darker shades would still look right?"
+    },
+    {
+      "topic": "Form fields",
+      "today": "Border color, corners, padding and the active outline all vary.",
+      "question": "What should one standard field look like?"
+    },
+    {
+      "topic": "Error color",
+      "today": "Mostly red 600 on web and red 500 on native.",
+      "question": "Can both use the same red?"
+    },
+    {
+      "topic": "Success color",
+      "today": "Green 600 and 700, plus emerald in a few places.",
+      "question": "Which one should stay?"
+    },
+    {
+      "topic": "Font",
+      "today": "Inter on web, and the phone's own font on native.",
+      "question": "Is this on purpose?"
+    },
+    {
+      "topic": "Page titles",
+      "today": "Usually 20px semibold on web. 24px or 30px, bold or semibold, on native.",
+      "question": "Should they match?"
+    },
+    {
+      "topic": "Cards",
+      "today": "12px or 16px corners, zinc or slate borders, with or without a small shadow.",
+      "question": "When should each be used?"
+    }
+  ]
+}

@@ -32,6 +32,12 @@ Export it from both `packages/ui/src/index.ts` and `packages/ui/src/index.native
 - When a change truly applies to one side only, add a line to the PR description: `Parity exception (Button): hover style only exists on web`
 - CI can't tell whether the two look alike. Compare them in Storybook when reviewing
 
+## Theme
+
+- `packages/theme/src/theme.data.json` is the only place theme values live. `theme.schema.ts` checks it
+- It holds what SingJam uses today, for review. No app imports it yet
+- `docs/theming/usage/usage.data.json` records how often SingJam used each value on the day it was counted. Update it only from a new count
+
 ## Styling
 
 - Tailwind classes, with NativeWind on native. No other UI library
