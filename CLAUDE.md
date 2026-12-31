@@ -10,6 +10,19 @@ The shared component library and theme for Sacred Music Fellowship apps. These r
 - A new dependency needs approval first
 - **The Security check** (`scripts/check-security.mjs`) fails when a file, a commit or the PR's text contains something internal. Deleting it in a later commit isn't enough, because the history is public too: rewrite the commit. When something else turns up that shouldn't be public, add it to `RULES`
 
+## Pull requests
+
+Fill in every section of the PR template, and keep the description current when the PR changes.
+
+**Before and after screenshots are required for every page and component the PR adds or changes**, not just the main one:
+- Give each its own heading. Show a component on web and native, in every variant that changed
+- For something new, write "New" under Before. For something removed, write "Removed" under After
+- When the layout changes with width, add a pair at phone width (375px)
+- A shared change, such as a theme value, needs a pair for each page and component that looks different because of it
+- When nothing visible changed, write "No visible change" and why
+- Retake them when a later commit changes how something looks
+- Put images on the `pr-assets` branch under `<branch name>/`, and link to them by commit so they never change. Never add them to the PR's own branch, and never merge or delete `pr-assets`
+
 ## Components
 
 Each component has its own folder, `packages/ui/src/components/<Name>/`:
