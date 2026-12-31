@@ -32,6 +32,12 @@ updates:
         update-types: ["version-update:semver-major", "version-update:semver-minor", "version-update:semver-patch"]
       - dependency-name: tailwindcss
         update-types: ["version-update:semver-major"]
+      # Apps compile Chorale's source with their own TypeScript, so move when SingJam does (ENG-222).
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      # Storybook accepts react-native-web only up to 0.21. Remove this once it accepts 0.22.
+      - dependency-name: "react-native-web"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
 
   - package-ecosystem: github-actions
     directory: "/"
