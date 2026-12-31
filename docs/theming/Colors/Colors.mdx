@@ -1,0 +1,36 @@
+import { Meta, Unstyled } from "@storybook/addon-docs/blocks";
+import { ColorRoles, OtherColors, Palette, Readability } from "./Colors";
+
+<Meta title="Theming/Colors" />
+
+# Colors
+
+## What each color is for
+
+<Unstyled>
+  <ColorRoles />
+</Unstyled>
+
+## How readable text is
+
+Accessibility guidelines (WCAG AA) ask for a contrast of at least 4.5 to 1 for normal text.
+
+<Unstyled>
+  <Readability />
+</Unstyled>
+
+## The palette in use
+
+Every Tailwind color in the code, with how many times each app uses it. “Shared” is code both apps use.
+
+<Unstyled>
+  <Palette />
+</Unstyled>
+
+## Colors outside the palette
+
+Logos, other companies' buttons and set PDFs use their own colors.
+
+<Unstyled>
+  <OtherColors />
+</Unstyled>

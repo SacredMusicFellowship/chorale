@@ -1,0 +1,35 @@
+import { Meta, Unstyled } from "@storybook/addon-docs/blocks";
+import { Differences } from "./Overview";
+
+<Meta title="Theming/Overview" />
+
+# SingJam's theming today
+
+These pages list the styling rules SingJam uses now, on web and native. They're here to be reviewed. Nothing on them has been decided, and no app uses this theme yet.
+
+- **Colors:** what each color is for, how readable text is, and every color in the code
+- **Typography:** fonts, sizes and weights
+- **Shape and spacing:** corners, shadows and gaps
+- **Buttons and fields:** the common versions, with their styles
+
+SingJam has no theme file. Most components set their own styles with Tailwind's default colors and sizes, so small differences have built up. The exceptions are a shared style for web form fields, and shared colors for song roles, singing voices and musical keys.
+
+## What to review
+
+<Unstyled>
+  <Differences />
+</Unstyled>
+
+## How to suggest a change
+
+Comment on the pull request or open an issue. To try a change, edit `packages/theme/src/theme.data.json` and these pages update. A value you add shows “—” instead of a count. The samples on the Buttons and fields page show today's code, so they don't change.
+
+## About the numbers
+
+Uses are counted by searching SingJam's code on 30 December 2026, so they're approximate. They show what's common, not what's right.
+
+- **Colors** include Tailwind classes and hex values, in web, native and the code they share. A shared color can appear on many screens but counts once
+- **Sizes, weights, corners, shadows and spacing** count Tailwind classes in the web and native apps
+- **Buttons, fields and cards** count elements with the same colors, text, padding, border and corners. Those with styles chosen while the app runs can be missed
+
+Native samples are drawn in the browser, so check the real look on a phone.

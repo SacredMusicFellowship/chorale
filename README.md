@@ -26,6 +26,7 @@ Storybook opens at http://localhost:6006 and shows the web and native version of
 | Command | What it does |
 |---|---|
 | `npm run typecheck` | Checks types |
+| `npm test` | Tests the theme and the theming pages |
 | `npm run build-storybook` | Builds the hosted component page |
 | `npm run check:parity` | Checks every component has matching web and native versions |
 | `npm run check:a11y` | Checks every built Storybook page for accessibility problems, at desktop and phone width. Run `npm run build-storybook` first, and `npx playwright install --only-shell chromium` once |

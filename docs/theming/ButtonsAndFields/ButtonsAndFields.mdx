@@ -1,0 +1,38 @@
+import { Meta, Unstyled } from "@storybook/addon-docs/blocks";
+import { Cards, Fields, MainButtons, OtherButtons } from "./ButtonsAndFields";
+
+<Meta title="Theming/Buttons and fields" />
+
+# Buttons, fields and cards
+
+The most common versions in the code. Point at a button or click into a field to see how it responds.
+
+Each row counts elements with the same colors, text, padding, border and corners. Width, shadow, transition and disabled classes are left out, and so are rarer versions.
+
+**Disabled buttons** aren't shown. On web they fade, usually to 50% (114 uses) and sometimes to 40% (30 uses).
+
+## Main buttons
+
+<Unstyled>
+  <MainButtons />
+</Unstyled>
+
+## Other buttons
+
+<Unstyled>
+  <OtherButtons />
+</Unstyled>
+
+## Form fields
+
+On screens up to 768px wide, web fields use 16px text whatever their class says.
+
+<Unstyled>
+  <Fields />
+</Unstyled>
+
+## Cards
+
+<Unstyled>
+  <Cards />
+</Unstyled>

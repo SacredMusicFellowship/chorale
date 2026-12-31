@@ -38,6 +38,13 @@ CI checks the files, the shared options, both stories and both exports. It also 
 - When a change truly applies to one side only, add a line to the PR description: `Parity exception (Button): hover style only exists on web`
 - CI can't tell whether the two look alike. Compare them in Storybook when reviewing
 
+## Theme
+
+- `packages/theme/src/theme.data.json` is the only place theme values live. `theme.schema.ts` checks it
+- It holds what SingJam uses today, for review. No app imports it yet
+- `docs/theming/usage/usage.data.json` records how often SingJam used each value on the day it was counted. Update it only from a new count
+- A test compares the theme with Tailwind's defaults, which is what SingJam uses today. When a change is agreed, add its name to `AGREED_CHANGES` in `theme.test.ts`
+
 ## Styling
 
 - Tailwind classes, with NativeWind on native. No other UI library

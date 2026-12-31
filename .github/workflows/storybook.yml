@@ -26,6 +26,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npm run test:scripts
+      - run: npm test
       - run: npm run build-storybook
       - run: npx playwright install --with-deps --only-shell chromium
       - run: npm run check:a11y
