@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "moduleSuffixes": [".native", ""],
+    "types": ["nativewind/types"]
+  },
+  "include": ["packages/*/src/**/*.native.ts", "packages/*/src/**/*.native.tsx"],
+  "exclude": []
+}

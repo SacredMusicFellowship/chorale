@@ -1,0 +1,8 @@
+{
+  "name": "@sacredmusicfellowship/theme",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Colors, fonts, corners and spacing shared by Sacred Music Fellowship apps",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" }
+}
