@@ -5,13 +5,14 @@ The shared component library and theme for Sacred Music Fellowship apps. These r
 ## Working rules
 
 - **The repo is public.** No Asana links or ids (refer to a task by its Task ID, such as `ENG-306`), no people's names, no secrets, and fake data only in stories, tests and screenshots
-- Never commit to `main`. Branch as `type/short-description` and open a PR. A person merges it
-- Commit messages start with `feat:`, `fix:`, `chore:`, `refactor:` or `docs:`, and end with the Task ID in brackets
+- Never commit to `main`. Branch as `type/short-description` and open a PR
+- **Only a person merges a PR.** Claude opens it and keeps it green, and never merges it, including by pushing one PR's branch into another's
+- Commit messages start with `feat:`, `fix:`, `chore:`, `refactor:` or `docs:`, and end with the Task ID in brackets. Dependabot's PRs don't need a Task ID, an Asana task or the PR template
 - A new dependency needs approval first
-- **Show a short plan and wait for an OK** before anything bigger than a small fix, such as a typo or a one-line change
+- **Show a short plan and wait for an OK** before starting. Only typos and wording fixes can skip it. A change to a theme value or a component's options always needs an OK, even when it's one line
 - **Stay in scope.** Don't make changes the task didn't ask for. If something else needs fixing, say so and suggest a follow-up task
 - **A code review lists every finding**, minor and existing ones included, each with its severity
-- Every piece of work has a task in the SMF Engineering project in Asana. Follow [SingJam's Asana rules](https://github.com/SacredMusicFellowship/singjam-connect/blob/main/docs/ASANA.md). A task moves to Done only after its PR is merged
+- Every piece of work has a task in the SMF Engineering project in Asana. Follow [SingJam's Asana rules](https://github.com/SacredMusicFellowship/singjam-connect/blob/main/docs/ASANA.md). Chorale tasks use Phase `Engineering: Architecture` and Type `Task` (or `Bug`), with App Module left blank. A task moves to Done only after its work reaches `main`, not when a stacked PR merges into the branch below
 - **The Security check** (`scripts/check-security.mjs`) fails when a file, a commit or the PR's text contains something internal. Deleting it in a later commit isn't enough, because the history is public too: rewrite the commit. When something else turns up that shouldn't be public, add it to `RULES`
 
 ## Pull requests
@@ -29,10 +30,21 @@ Fill in every section of the PR template, and keep the description current when 
 
 ## Merging
 
-- **A PR into `main`** is merged with "Squash and merge"
-- **Stacked PRs** (a PR based on another PR's branch) are merged from the top down: run `git merge --no-ff` of each branch into the branch below it, and push. GitHub then marks each PR merged. Don't use GitHub's merge button on a stacked PR, because it also merges every PR below it, `main` included. Last, the bottom PR is squashed into `main`
-- Squashing the bottom PR first makes the ones above it conflict, because git no longer sees that they share the same work. If that happens, merge `main` into the next PR's branch and keep both sides' changes
-- Every merge into `main` updates the hosted Storybook
+A person does every merge of a PR, stacked or not.
+
+- **A PR into `main`** is merged with "Squash and merge", never "Rebase and merge"
+- After a merge into `main`, the hosted Storybook updates once the checks pass there. If the page doesn't change, look at the Storybook run in GitHub Actions
+
+**Stacked PRs** (a PR based on another PR's branch) are merged from the top down:
+1. Merge each PR into the branch below it with "Create a merge commit". If the PR page shows GitHub's stack map, don't use its merge button, because it also merges every PR below, `main` included. Run `git merge --no-ff` of each branch into the one below and push instead
+2. Copy the screenshots and any `Parity exception` lines from the merged PRs into the bottom PR's description. The parity check reads only that one
+3. Squash the bottom PR into `main`
+
+**If the bottom PR was squashed first**, the next PR conflicts, because git no longer sees that they share the same work. Claude can do this fix, since it only changes the PR's own branch:
+1. Merge the bottom branch's last commit into the next PR's branch, if it isn't there yet
+2. Check that `git diff <bottom branch's last commit> <squash commit>` prints nothing. If it prints something, stop and resolve the conflicts by hand
+3. Run `git merge -s ours <squash commit>`, which keeps the next PR's version of every file
+4. Merge `main` as usual, to pick up anything newer
 
 ## Components
 
@@ -77,11 +89,11 @@ CI checks the files, the shared options, both stories and both exports. It also 
 
 ## Punctuation in text people see
 
-The same rules as SingJam, for components, stories and docs pages:
+For components, stories and docs pages. These are SingJam's rules, and the full version with more examples is under "Punctuation in UI text" in [SingJam's CLAUDE.md](https://github.com/SacredMusicFellowship/singjam-connect/blob/main/CLAUDE.md). If the two differ, follow SingJam's.
 
 - **Middle dot ` · `** (spaced) separates facts on one line: `3 songs · 2 jams`
 - **Em dash ` — `** (spaced) is for a break inside a sentence, or a name with a subtitle. A lone `—` marks an empty table cell
-- **En dash `–`** is for ranges: `3–20 characters`, and spaced between times: `7:00 PM – 9:00 PM`
+- **En dash `–`** is for ranges: no spaces between numbers or letters (`3–20 characters`, `A–Z`), spaced between times (`7:00 PM – 9:00 PM`)
 - **Hyphen `-`** is only for inside words and codes, never a separator
 - **Curly double quotes `“ ”`** go around quoted titles or words. Apostrophes stay straight: `you'll`
-- **No typed bullets `•`.** Use list markup or rows
+- **No typed bullets `•`.** Use list markup or rows. `••••` is only for a password placeholder
