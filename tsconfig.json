@@ -7,9 +7,11 @@
     "jsx": "react-jsx",
     "strict": true,
     "noEmit": true,
+    "allowJs": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "types": ["nativewind/types", "vite/client"]
   },
-  "include": ["packages/*/src", "docs", ".storybook/*.ts"]
+  "include": ["packages/*/src", "docs", ".storybook/*.ts"],
+  "exclude": ["**/*.native.ts", "**/*.native.tsx"]
 }

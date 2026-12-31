@@ -1,16 +1,17 @@
 import type { ReactNode } from "react";
-import { RuleTable } from "../RuleTable/RuleTable";
+import { RuleTable } from "../../components/RuleTable/RuleTable";
 import type { Sample } from "../usage/usage.types";
 import { usage } from "../usage/usage";
 
-function SampleTable({ samples, render }: { samples: Sample[]; render: (sample: Sample) => ReactNode }) {
+function SampleTable({ label, samples, render }: { label: string; samples: Sample[]; render: (sample: Sample) => ReactNode }) {
   return (
     <RuleTable
+      label={label}
       headings={["Sample", "Version", "App", "Uses", "Tailwind classes"]}
       rows={samples.map((sample) => ({
         key: `${sample.app} ${sample.name}`,
         cells: [
-          render(sample),
+          <div data-a11y-sample>{render(sample)}</div>,
           sample.name,
           sample.app === "web" ? "Web" : "Native",
           sample.uses,
@@ -23,18 +24,20 @@ function SampleTable({ samples, render }: { samples: Sample[]; render: (sample: 
   );
 }
 
+// Buttons with no side padding fill their container in the app.
 const button = ({ className, labelClassName }: Sample) => (
-  <button type="button" className={`whitespace-nowrap ${className}`}>
+  <button type="button" className={`whitespace-nowrap ${className} ${/\bpx?-/.test(className) ? "" : "w-44"}`}>
     {labelClassName ? <span className={labelClassName}>Save</span> : "Save"}
   </button>
 );
 
-export const MainButtonSizes = () => <SampleTable samples={usage.mainButtonSizes} render={button} />;
+export const MainButtons = () => <SampleTable label="Main buttons" samples={usage.mainButtons} render={button} />;
 
-export const OtherButtons = () => <SampleTable samples={usage.buttons} render={button} />;
+export const OtherButtons = () => <SampleTable label="Other buttons" samples={usage.buttons} render={button} />;
 
 export const Fields = () => (
   <SampleTable
+    label="Form fields"
     samples={usage.fields}
     render={({ app, name, className }) => (
       <input aria-label={`${app} field: ${name}`} placeholder="Song title" className={`w-44 ${className}`} />
@@ -44,6 +47,7 @@ export const Fields = () => (
 
 export const Cards = () => (
   <SampleTable
+    label="Cards"
     samples={usage.cards}
     render={({ className }) => <div className={`my-1 w-44 text-sm ${className}`}>Song title</div>}
   />

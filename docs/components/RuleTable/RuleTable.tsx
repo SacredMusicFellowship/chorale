@@ -1,9 +1,14 @@
-import type { ReactNode } from "react";
+import type { RuleTableProps } from "./RuleTable.types";
 
-export function RuleTable({ headings, rows }: { headings: string[]; rows: { key: string; cells: ReactNode[] }[] }) {
+export function RuleTable({ label, headings, rows }: RuleTableProps) {
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full border-collapse text-left text-sm text-zinc-900">
+    <div
+      role="region"
+      aria-label={label}
+      tabIndex={0}
+      className="overflow-x-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-700"
+    >
+      <table className="w-full min-w-[44rem] border-collapse text-left text-sm text-zinc-900">
         <thead>
           <tr>
             {headings.map((heading) => (

@@ -1,18 +1,20 @@
 import { Meta, Unstyled } from "@storybook/addon-docs/blocks";
-import { Cards, Fields, MainButtonSizes, OtherButtons } from "./ButtonsAndFields";
+import { Cards, Fields, MainButtons, OtherButtons } from "./ButtonsAndFields";
 
 <Meta title="Theming/Buttons and fields" />
 
 # Buttons, fields and cards
 
-The most common versions in the code, drawn with their exact Tailwind classes. Point at a button or click into a field to see how it responds.
+The most common versions in the code. Point at a button or click into a field to see how it responds.
 
-Uses count the exact version shown. Main buttons are counted by size, whatever else differs. Rarer versions are left out.
+Each row counts elements with the same colors, text, padding, border and corners. Width, shadow, transition and disabled classes are left out, and so are rarer versions.
 
-## Main button on web
+**Disabled buttons** aren't shown. On web they fade, usually to 50% (114 uses) and sometimes to 40% (30 uses).
+
+## Main buttons
 
 <Unstyled>
-  <MainButtonSizes />
+  <MainButtons />
 </Unstyled>
 
 ## Other buttons
@@ -22,6 +24,8 @@ Uses count the exact version shown. Main buttons are counted by size, whatever e
 </Unstyled>
 
 ## Form fields
+
+On screens up to 768px wide, web fields use 16px text whatever their class says.
 
 <Unstyled>
   <Fields />

@@ -13,3 +13,11 @@ export function contrast(first: string, second: string): number {
   const [lighter, darker] = [luminance(first), luminance(second)].sort((a, b) => b - a);
   return (lighter + 0.05) / (darker + 0.05);
 }
+
+// Rounds down where rounding up would show a color just short of the guideline as meeting it.
+export function formatContrast(ratio: number): string {
+  const rounded = ratio.toFixed(2);
+  return ratio < MINIMUM_CONTRAST && Number(rounded) >= MINIMUM_CONTRAST
+    ? (Math.floor(ratio * 100) / 100).toFixed(2)
+    : rounded;
+}

@@ -1,13 +1,14 @@
 import { theme } from "../../../packages/theme/src";
-import { RuleTable } from "../RuleTable/RuleTable";
-import { usage } from "../usage/usage";
+import { RuleTable } from "../../components/RuleTable/RuleTable";
+import { countOf } from "../usage/usage";
 
 export function Fonts() {
   return (
     <RuleTable
+      label="Fonts"
       headings={["App", "Font", "Used for"]}
       rows={theme.fonts.map(({ app, family, usedFor }) => ({
-        key: app,
+        key: `${app} ${family}`,
         cells: [app === "web" ? "Web" : "Native", family, usedFor],
       }))}
     />
@@ -17,6 +18,7 @@ export function Fonts() {
 export function FontSizes() {
   return (
     <RuleTable
+      label="Text sizes"
       headings={["Sample", "Name", "Size", "Web uses", "Native uses"]}
       rows={theme.fontSizes.map(({ name, px }) => ({
         key: name,
@@ -26,8 +28,8 @@ export function FontSizes() {
           </span>,
           name,
           `${px}px`,
-          usage.fontSizes[name].web,
-          usage.fontSizes[name].native,
+          countOf("fontSizes", name, "web"),
+          countOf("fontSizes", name, "native"),
         ],
       }))}
     />
@@ -37,6 +39,7 @@ export function FontSizes() {
 export function FontWeights() {
   return (
     <RuleTable
+      label="Text weights"
       headings={["Sample", "Name", "Weight", "Web uses", "Native uses"]}
       rows={theme.fontWeights.map(({ name, value }) => ({
         key: name,
@@ -46,8 +49,8 @@ export function FontWeights() {
           </span>,
           name,
           value,
-          usage.fontWeights[name].web,
-          usage.fontWeights[name].native,
+          countOf("fontWeights", name, "web"),
+          countOf("fontWeights", name, "native"),
         ],
       }))}
     />

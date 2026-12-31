@@ -4,12 +4,27 @@
     {
       "app": "web",
       "family": "Inter",
-      "usedFor": "Everything on screen"
+      "usedFor": "Almost everything on screen"
+    },
+    {
+      "app": "web",
+      "family": "Monospace",
+      "usedFor": "Ticket and discount codes, and code in blog posts"
+    },
+    {
+      "app": "web",
+      "family": "Noto Sans",
+      "usedFor": "Set PDFs"
     },
     {
       "app": "native",
       "family": "The phone's own font",
-      "usedFor": "Everything on screen"
+      "usedFor": "Almost everything on screen"
+    },
+    {
+      "app": "native",
+      "family": "Monospace",
+      "usedFor": "Code in blog posts"
     }
   ],
   "colors": [
@@ -75,9 +90,11 @@
     { "name": "sky-50", "hex": "#f0f9ff" },
     { "name": "sky-100", "hex": "#e0f2fe" },
     { "name": "sky-200", "hex": "#bae6fd" },
+    { "name": "sky-300", "hex": "#7dd3fc" },
     { "name": "sky-500", "hex": "#0ea5e9" },
     { "name": "sky-600", "hex": "#0284c7" },
     { "name": "sky-700", "hex": "#0369a1" },
+    { "name": "sky-800", "hex": "#075985" },
     { "name": "blue-50", "hex": "#eff6ff" },
     { "name": "blue-200", "hex": "#bfdbfe" },
     { "name": "blue-500", "hex": "#3b82f6" },
@@ -101,7 +118,8 @@
     { "name": "violet-700", "hex": "#6d28d9" },
     { "name": "violet-800", "hex": "#5b21b6" },
     { "name": "violet-900", "hex": "#4c1d95" },
-    { "name": "white", "hex": "#ffffff" }
+    { "name": "white", "hex": "#ffffff" },
+    { "name": "black", "hex": "#000000" }
   ],
   "roles": [
     {
@@ -109,208 +127,203 @@
       "name": "Main",
       "color": "amber-500",
       "usedFor": "Main buttons, active tab, app icon",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Brand",
       "name": "Hover",
       "color": "amber-400",
       "usedFor": "Main buttons when pointed at, and the outline of an active field",
-      "apps": [
-        "web"
-      ]
+      "apps": ["web"]
     },
     {
       "group": "Brand",
       "name": "Link",
       "color": "amber-600",
-      "usedFor": "Links, and most icons on native",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Links. On native, also header buttons and loading spinners",
+      "apps": ["web", "native"]
     },
     {
       "group": "Brand",
       "name": "Label",
       "color": "amber-700",
       "usedFor": "Text on a light amber background",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Brand",
       "name": "Tint",
       "color": "amber-50",
       "usedFor": "Selected and highlighted areas",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Text",
       "name": "Main text",
       "color": "zinc-900",
-      "usedFor": "Headings and body",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Headings and body, where a color is set",
+      "apps": ["web", "native"]
+    },
+    {
+      "group": "Text",
+      "name": "Default text",
+      "color": "slate-900",
+      "usedFor": "Web text and links with no color of their own",
+      "apps": ["web"]
+    },
+    {
+      "group": "Text",
+      "name": "Strong text",
+      "color": "zinc-700",
+      "usedFor": "Labels and outline buttons",
+      "apps": ["web", "native"]
     },
     {
       "group": "Text",
       "name": "Secondary text",
       "color": "zinc-600",
-      "usedFor": "Supporting text and outline buttons",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Supporting text and small outline buttons",
+      "apps": ["web", "native"]
     },
     {
       "group": "Text",
       "name": "Muted text",
       "color": "zinc-500",
       "usedFor": "Details under a title",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Text",
       "name": "Light text",
       "color": "zinc-400",
-      "usedFor": "Hints, empty states and section labels",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Hints, empty states, section labels, and most icons on native",
+      "apps": ["web", "native"]
     },
     {
       "group": "Surfaces",
       "name": "Card",
       "color": "white",
       "usedFor": "Cards, sheets and fields",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Surfaces",
       "name": "Page",
       "color": "slate-50",
       "usedFor": "Behind the page. Native also uses white",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Surfaces",
       "name": "Border",
       "color": "zinc-200",
       "usedFor": "Cards, dividers and outline buttons",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Surfaces",
       "name": "Field border",
       "color": "zinc-300",
-      "usedFor": "Form fields on web",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Many form fields",
+      "apps": ["web", "native"]
+    },
+    {
+      "group": "Surfaces",
+      "name": "Shared field border",
+      "color": "slate-300",
+      "usedFor": "The shared web field style, used in admin and the song editor",
+      "apps": ["web"]
     },
     {
       "group": "Surfaces",
       "name": "Top bar",
       "color": "slate-900",
-      "usedFor": "The bar at the top of every page",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Every page on web. On native, only tab screens and sign-in",
+      "apps": ["web", "native"]
     },
     {
       "group": "Status",
       "name": "Error",
       "color": "red-600",
       "usedFor": "Error text and delete buttons, mostly on web",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Status",
       "name": "Error (native)",
       "color": "red-500",
       "usedFor": "Error text, mostly on native",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
     },
     {
       "group": "Status",
       "name": "Success",
       "color": "green-700",
       "usedFor": "Confirmed and saved",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "apps": ["web", "native"]
+    },
+    {
+      "group": "Song roles",
+      "name": "Lead",
+      "color": "amber-700",
+      "usedFor": "Lead on a song, and lead vocals",
+      "apps": ["web", "native"]
+    },
+    {
+      "group": "Song roles",
+      "name": "Support",
+      "color": "sky-700",
+      "usedFor": "Support on a song, and backup vocals",
+      "apps": ["web", "native"]
+    },
+    {
+      "group": "Song roles",
+      "name": "Learn",
+      "color": "zinc-600",
+      "usedFor": "Learning a song",
+      "apps": ["web", "native"]
+    },
+    {
+      "group": "Song roles",
+      "name": "Musical key",
+      "color": "violet-800",
+      "usedFor": "The key chosen for a song",
+      "apps": ["web", "native"]
     },
     {
       "group": "Cues",
       "name": "Prompt",
       "color": "indigo-500",
-      "usedFor": "Prompts and invites",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "“Add this song” prompts and invites",
+      "apps": ["web", "native"]
     },
     {
       "group": "Cues",
       "name": "Public",
       "color": "sky-600",
-      "usedFor": "Anything marked public",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Public jams, and the “Collaborator” label on sets",
+      "apps": ["web", "native"]
     },
     {
       "group": "Cues",
       "name": "Private",
       "color": "violet-600",
-      "usedFor": "Anything marked private",
-      "apps": [
-        "web",
-        "native"
-      ]
+      "usedFor": "Private jams (rare)",
+      "apps": ["web", "native"]
+    },
+    {
+      "group": "Cues",
+      "name": "Suggestions",
+      "color": "violet-700",
+      "usedFor": "Suggested improvements in the song editor",
+      "apps": ["web"]
     },
     {
       "group": "Cues",
       "name": "Song editor",
       "color": "teal-700",
       "usedFor": "Song editor links and labels",
-      "apps": [
-        "web"
-      ]
+      "apps": ["web"]
     }
   ],
   "fontSizes": [

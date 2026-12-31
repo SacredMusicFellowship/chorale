@@ -8,6 +8,7 @@ The shared component library and theme for Sacred Music Fellowship apps. These r
 - Never commit to `main`. Branch as `type/short-description` and open a PR. A person merges it
 - Commit messages start with `feat:`, `fix:`, `chore:`, `refactor:` or `docs:`, and end with the Task ID in brackets
 - A new dependency needs approval first
+- **The Security check** (`scripts/check-security.mjs`) fails when a file, a commit or the PR's text contains something internal. Deleting it in a later commit isn't enough, because the history is public too: rewrite the commit. When something else turns up that shouldn't be public, add it to `RULES`
 
 ## Components
 
@@ -23,12 +24,17 @@ Each component has its own folder, `packages/ui/src/components/<Name>/`:
 | `<Name>.test.tsx`, `<Name>.native.test.tsx` | Tests for each version |
 | `<Name>.css` | Optional, only for styles that don't fit as Tailwind classes |
 
-Export it from both `packages/ui/src/index.ts` and `packages/ui/src/index.native.ts`.
+Export it from both `packages/ui/src/index.ts` and `packages/ui/src/index.native.ts`, as `./components/<Name>/<Name>`.
+
+One component imports another without the `.native` part (`../Icon/Icon`). Apps, Storybook and the type check each pick the right version.
+
+CI checks the files, the shared options, both stories and both exports. It also checks every Storybook page for accessibility problems.
 
 ## Web and native stay in step
 
 - **A change to one version updates the other in the same PR.** CI fails otherwise
 - Both versions take the same options, imported from `<Name>.types.ts`
+- The options (`.schema.ts`, `.types.ts`), tests, stories and plain `.ts` helpers belong to both versions, so changing only those is fine
 - When a change truly applies to one side only, add a line to the PR description: `Parity exception (Button): hover style only exists on web`
 - CI can't tell whether the two look alike. Compare them in Storybook when reviewing
 
@@ -37,6 +43,7 @@ Export it from both `packages/ui/src/index.ts` and `packages/ui/src/index.native
 - `packages/theme/src/theme.data.json` is the only place theme values live. `theme.schema.ts` checks it
 - It holds what SingJam uses today, for review. No app imports it yet
 - `docs/theming/usage/usage.data.json` records how often SingJam used each value on the day it was counted. Update it only from a new count
+- A test compares the theme with Tailwind's defaults, which is what SingJam uses today. When a change is agreed, add its name to `AGREED_CHANGES` in `theme.test.ts`
 
 ## Styling
 
