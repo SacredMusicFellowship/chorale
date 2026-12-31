@@ -30,7 +30,7 @@ Fill in every section of the PR template, and keep the description current when 
 ## Merging
 
 - **A PR into `main`** is merged with "Squash and merge"
-- **Stacked PRs** (a PR based on another PR's branch) are merged from the top down, each into the branch below it with "Create a merge commit". Then the bottom PR is squashed into `main`
+- **Stacked PRs** (a PR based on another PR's branch) are merged from the top down: run `git merge --no-ff` of each branch into the branch below it, and push. GitHub then marks each PR merged. Don't use GitHub's merge button on a stacked PR, because it also merges every PR below it, `main` included. Last, the bottom PR is squashed into `main`
 - Squashing the bottom PR first makes the ones above it conflict, because git no longer sees that they share the same work. If that happens, merge `main` into the next PR's branch and keep both sides' changes
 - Every merge into `main` updates the hosted Storybook
 
