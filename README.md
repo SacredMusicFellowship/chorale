@@ -11,7 +11,7 @@ Neither package has been published yet.
 
 ## Getting started
 
-Needs Node 22.13 or newer.
+Needs Node 22.13 or newer in version 22, 24.3 or newer in version 24, or 26 and up. React Native sets this range.
 
 ```bash
 nvm use
@@ -28,7 +28,8 @@ Storybook opens at http://localhost:6006 and shows the web and native version of
 | `npm run typecheck` | Checks types |
 | `npm run build-storybook` | Builds the hosted component page |
 | `npm run check:parity` | Checks every component has matching web and native versions |
+| `npm run check:a11y` | Checks every built Storybook page for accessibility problems, at desktop and phone width. Run `npm run build-storybook` first, and `npx playwright install --only-shell chromium` once |
 | `npm run check:security` | Checks nothing internal is about to be published |
-| `npm run test:scripts` | Tests the parity check |
+| `npm run test:scripts` | Tests the checks themselves |
 
 See [CLAUDE.md](CLAUDE.md) for the rules on adding and changing components.

@@ -8,6 +8,11 @@ on:
 permissions:
   contents: read
 
+# Pushes to main publish one at a time, so an older build never replaces a newer page.
+concurrency:
+  group: storybook-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   build:
     name: Type check and Storybook build
@@ -20,7 +25,10 @@ jobs:
           cache: npm
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
+      - run: npm run test:scripts
       - run: npm run build-storybook
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: npm run check:a11y
       - if: github.event_name == 'push'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
@@ -37,8 +45,6 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    concurrency:
-      group: pages
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
