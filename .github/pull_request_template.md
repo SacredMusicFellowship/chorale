@@ -14,7 +14,20 @@ Parity exception (Button): hover style only exists on web
 
 ## Screenshots
 
-<!-- Before and after for web and native, for any visible change. Fake data only. -->
+<!--
+Before and after for EVERY page and component this PR adds or changes. One heading each.
+- Component: web and native, in every variant that changed
+- New: write "New" under Before. Removed: write "Removed" under After
+- Layout that changes with width: add a phone width pair
+- Nothing visible changed: write "No visible change" and why
+Retake them when the PR changes. Fake data only. See "Pull requests" in CLAUDE.md for where images go.
+-->
+
+### Name of the page or component
+
+| Before | After |
+|---|---|
+|  |  |
 
 ## How to check it
 
