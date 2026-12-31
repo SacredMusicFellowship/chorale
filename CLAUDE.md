@@ -8,6 +8,10 @@ The shared component library and theme for Sacred Music Fellowship apps. These r
 - Never commit to `main`. Branch as `type/short-description` and open a PR. A person merges it
 - Commit messages start with `feat:`, `fix:`, `chore:`, `refactor:` or `docs:`, and end with the Task ID in brackets
 - A new dependency needs approval first
+- **Show a short plan and wait for an OK** before anything bigger than a small fix, such as a typo or a one-line change
+- **Stay in scope.** Don't make changes the task didn't ask for. If something else needs fixing, say so and suggest a follow-up task
+- **A code review lists every finding**, minor and existing ones included, each with its severity
+- Every piece of work has a task in the SMF Engineering project in Asana. Follow [SingJam's Asana rules](https://github.com/SacredMusicFellowship/singjam-connect/blob/main/docs/ASANA.md). A task moves to Done only after its PR is merged
 - **The Security check** (`scripts/check-security.mjs`) fails when a file, a commit or the PR's text contains something internal. Deleting it in a later commit isn't enough, because the history is public too: rewrite the commit. When something else turns up that shouldn't be public, add it to `RULES`
 
 ## Pull requests
@@ -22,6 +26,13 @@ Fill in every section of the PR template, and keep the description current when 
 - When nothing visible changed, write "No visible change" and why
 - Retake them when a later commit changes how something looks
 - Put images on the `pr-assets` branch under `<branch name>/`, and link to them by commit so they never change. Never add them to the PR's own branch, and never merge or delete `pr-assets`
+
+## Merging
+
+- **A PR into `main`** is merged with "Squash and merge"
+- **Stacked PRs** (a PR based on another PR's branch) are merged from the top down, each into the branch below it with "Create a merge commit". Then the bottom PR is squashed into `main`
+- Squashing the bottom PR first makes the ones above it conflict, because git no longer sees that they share the same work. If that happens, merge `main` into the next PR's branch and keep both sides' changes
+- Every merge into `main` updates the hosted Storybook
 
 ## Components
 
@@ -63,3 +74,14 @@ CI checks the files, the shared options, both stories and both exports. It also 
 - Tailwind classes, with NativeWind on native. No other UI library
 - Set text sizes explicitly. React Native's default text is smaller than the web's, so the two versions drift without it
 - Components hold no app logic: no data fetching, no Supabase, no Next.js or Expo Router
+
+## Punctuation in text people see
+
+The same rules as SingJam, for components, stories and docs pages:
+
+- **Middle dot ` · `** (spaced) separates facts on one line: `3 songs · 2 jams`
+- **Em dash ` — `** (spaced) is for a break inside a sentence, or a name with a subtitle. A lone `—` marks an empty table cell
+- **En dash `–`** is for ranges: `3–20 characters`, and spaced between times: `7:00 PM – 9:00 PM`
+- **Hyphen `-`** is only for inside words and codes, never a separator
+- **Curly double quotes `“ ”`** go around quoted titles or words. Apostrophes stay straight: `you'll`
+- **No typed bullets `•`.** Use list markup or rows
